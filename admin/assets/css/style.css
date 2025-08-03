@@ -1,0 +1,72 @@
+.login {
+  margin-top: 150px;
+}
+.login .login-form {
+  padding: 25px 10px 50px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.topbar{
+  background-color: rgb(51, 199, 192);
+  padding-top: 5px;
+  padding-bottom: 5px;
+  box-shadow: 0px 5px 5px 0px #9b9b9b;
+}
+
+.topbar span{
+  color: #fff;
+  margin-top: 5px;
+  display: block;
+  font-size: 24px;
+}
+.topbar button, .topbar button:hover, .topbar button:active, .topbar button:focus-visible{
+  background-color: transparent!important;
+  border: none;
+}
+.footer{
+  background-color: rgb(73, 73, 206);
+  color: #fff;
+  padding-top: 10px;
+}
+.sidebar{
+  background-color:rgb(73, 73, 206);
+  color: #fff;
+  min-height: 480px;
+}
+.sidebar ul{
+  padding-left: 0px;
+  
+}
+.sidebar ul li{
+  list-style-type: none;
+  border-bottom: 1px solid #fff;
+  padding: 5px ;
+}
+.sidebar ul li:hover{
+  background-color: #45459d;
+}
+.sidebar ul li a{
+  display: block;
+  text-decoration: none;
+  color: #fff;
+}
+.m-0{
+  margin: 0px;
+}
+.p-0{
+  padding: 0px;
+}
+.page-content{
+  height: 98%;
+  margin: 15px auto;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+.contactus {
+  margin-top: 150px;
+}
+.contactus .contactus-form {
+  padding: 25px 10px 50px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
